@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500422246772",
+    "project_id": "ai-smart-study-planner-6ea8d",
+    "storage_bucket": "ai-smart-study-planner-6ea8d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500422246772:android:2c185f277544124102ac21",
+        "android_client_info": {
+          "package_name": "com.example.ai_smart_study_planner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0yuEQbK8v4uTKD2h2Wh1uRXltTmV5PQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
